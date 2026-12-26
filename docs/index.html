@@ -105,6 +105,35 @@
       letter-spacing: 0.04em;
     }
 
+    .status-pill {
+      background: var(--panel-2);
+      border: 1px solid var(--border);
+      color: var(--muted);
+      padding: 0.3rem 0.65rem;
+      border-radius: 4px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .status-pill.running {
+      border-color: var(--amber);
+      color: var(--amber);
+      background: var(--amber-dim);
+    }
+
+    .status-pill.queued {
+      border-color: var(--cyan);
+      color: var(--cyan);
+      background: var(--cyan-dim);
+    }
+
+    .status-pill.idle {
+      border-color: var(--neon);
+      color: var(--neon);
+      background: var(--neon-dim);
+    }
+
     .btn {
       background: var(--panel-2);
       color: var(--text);
@@ -371,6 +400,7 @@
         <span class="cursor"></span>
       </div>
       <div class="top-right">
+        <a class="status-pill" id="actionStatusPill" href="https://github.com/kaiserone01/oldman/actions" target="_blank" rel="noopener">ACTION: ...</a>
         <div class="countdown-pill" id="countdownPill">NEXT_SYNC: --:--</div>
         <a class="btn" href="https://wiseoldman.net/names" target="_blank" rel="noopener">wom/names</a>
         <button class="btn btn-accent" id="refreshBtn">reload()</button>
@@ -611,10 +641,51 @@
       renderCandidates();
     });
 
-    document.getElementById('refreshBtn').addEventListener('click', loadData);
+    let lastSeenRunStatus = null;
+
+    async function checkActionStatus() {
+      const pill = document.getElementById('actionStatusPill');
+      try {
+        const res = await fetch(
+          'https://api.github.com/repos/kaiserone01/oldman/actions/workflows/check-names.yml/runs?per_page=1'
+        );
+        if (!res.ok) return;
+        const data = await res.json();
+        const run = data.workflow_runs && data.workflow_runs[0];
+        if (!run) return;
+
+        pill.href = run.html_url || 'https://github.com/kaiserone01/oldman/actions';
+        pill.className = 'status-pill';
+
+        if (run.status === 'in_progress') {
+          pill.classList.add('running');
+          pill.textContent = 'ACTION: RUNNING ⚡';
+        } else if (run.status === 'queued' || run.status === 'waiting') {
+          pill.classList.add('queued');
+          pill.textContent = 'ACTION: QUEUED ⏳';
+        } else {
+          pill.classList.add('idle');
+          const icon = run.conclusion === 'success' ? '✅' : '⚠️';
+          pill.textContent = `ACTION: IDLE ${icon}`;
+          if (lastSeenRunStatus && lastSeenRunStatus !== 'completed') {
+            loadData();
+          }
+        }
+        lastSeenRunStatus = run.status;
+      } catch {
+        // Ignore transient GitHub API rate-limit errors
+      }
+    }
+
+    document.getElementById('refreshBtn').addEventListener('click', () => {
+      loadData();
+      checkActionStatus();
+    });
 
     setInterval(updateCountdown, 1000);
+    setInterval(checkActionStatus, 15000);
     loadData();
+    checkActionStatus();
   </script>
 </body>
 </html>
