@@ -1,14 +1,30 @@
 {
-  "updatedAt": "2026-12-26T20:43:31.403Z",
+  "updatedAt": "2026-12-26T20:35:03.185Z",
   "stats": {
-    "totalScanned": 64,
-    "scannedThisRun": 5,
-    "totalCandidatesFound": 8,
-    "twoLetterCount": 1,
-    "threeLetterCount": 7,
-    "lastRunNewCount": 0
+    "totalScanned": 84,
+    "scannedThisRun": 25,
+    "totalCandidatesFound": 10,
+    "twoLetterCount": 2,
+    "threeLetterCount": 8,
+    "lastRunNewCount": 2
   },
   "candidates": [
+    {
+      "name": "5h",
+      "length": 2,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "foundAt": "2026-12-26T20:35:03.185Z"
+    },
+    {
+      "name": "2gg",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "foundAt": "2026-12-26T20:35:03.185Z"
+    },
     {
       "name": "9r0",
       "length": 3,
