@@ -21,6 +21,8 @@ const MAX_CANDIDATES = 500;
 const MAX_FEED_RELEASES = 100;
 
 const ALPHANUM = 'abcdefghijklmnopqrstuvwxyz0123456789';
+const DIGITS = '0123456789';
+const SEPARATORS = ['-', '_', ' '];
 
 const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 
@@ -120,22 +122,38 @@ async function fetchWomNameChanges(limit = 50) {
 }
 
 /**
- * Generates random 2- and 3-letter RSN candidates not yet checked.
+ * Generates random 2- and 3-char RSN candidates not yet checked,
+ * giving extra weight to numbers and middle separators (-, _, space)
+ * which have higher availability in OSRS.
  */
 function pickCandidates(count, alreadyCheckedSet) {
   const picks = [];
   const seen = new Set();
   let attempts = 0;
-  const maxAttempts = count * 30;
+  const maxAttempts = count * 40;
+  const randChar = (pool) => pool[Math.floor(Math.random() * pool.length)];
 
   while (picks.length < count && attempts < maxAttempts) {
     attempts++;
-    // 35% chance of 2-letter, 65% chance of 3-letter
-    const len = Math.random() < 0.35 ? 2 : 3;
+    const len = Math.random() < 0.30 ? 2 : 3;
     let name = '';
-    for (let i = 0; i < len; i++) {
-      name += ALPHANUM[Math.floor(Math.random() * ALPHANUM.length)];
+
+    if (len === 2) {
+      // Bias toward at least one digit for 2-char names
+      name = Math.random() < 0.65
+        ? (Math.random() < 0.5 ? randChar(ALPHANUM) + randChar(DIGITS) : randChar(DIGITS) + randChar(ALPHANUM))
+        : randChar(ALPHANUM) + randChar(ALPHANUM);
+    } else if (Math.random() < 0.35) {
+      // 3-char with middle separator (-, _, or space)
+      const sep = SEPARATORS[Math.floor(Math.random() * SEPARATORS.length)];
+      name = randChar(ALPHANUM) + sep + randChar(ALPHANUM);
+    } else {
+      // 3-char alphanumeric with higher digit probability
+      for (let i = 0; i < 3; i++) {
+        name += Math.random() < 0.45 ? randChar(DIGITS) : randChar(ALPHANUM);
+      }
     }
+
     const lower = name.toLowerCase();
     if (!alreadyCheckedSet.has(lower) && !seen.has(lower)) {
       seen.add(lower);

@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-26T21:04:40.794Z",
+  "updatedAt": "2026-12-26T21:18:35.437Z",
   "stats": {
-    "totalScanned": 110,
-    "scannedThisRun": 25,
+    "totalScanned": 116,
+    "scannedThisRun": 6,
     "totalCandidatesFound": 18,
     "twoLetterCount": 2,
     "threeLetterCount": 16,
-    "lastRunNewCount": 8
+    "lastRunNewCount": 0
   },
   "candidates": [
     {

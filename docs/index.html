@@ -456,6 +456,30 @@
         </table>
       </div>
     </details>
+
+    <details class="feed-accordion">
+      <summary>
+        <span>🎲 Generador local de combinaciones (para probar en OSRS — no interfiere con el escáner)</span>
+        <span style="color: var(--muted); font-size: 0.72rem;">[click para expandir/contraer]</span>
+      </summary>
+      <div style="padding: 0.65rem 0.8rem; border-top: 1px solid var(--border); display: flex; flex-direction: column; gap: 0.55rem;">
+        <div style="display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center;">
+          <label style="color: var(--muted); font-size: 0.75rem;">
+            len:
+            <select id="genLen" class="btn" style="padding: 0.22rem 0.45rem;">
+              <option value="3" selected>3 caracteres</option>
+              <option value="2">2 caracteres</option>
+              <option value="mix">2 y 3 mixto</option>
+            </select>
+          </label>
+          <label style="color: var(--muted); font-size: 0.75rem; display: flex; align-items: center; gap: 0.3rem; cursor: pointer;">
+            <input type="checkbox" id="genSep" checked /> incluir guion/espacio (-, _, espacio)
+          </label>
+          <button class="btn btn-accent" id="genBtn">gen(24)</button>
+        </div>
+        <div id="genGrid" style="display: flex; flex-wrap: wrap; gap: 0.4rem;"></div>
+      </div>
+    </details>
   </div>
 
   <script>
@@ -692,6 +716,50 @@
       loadData();
       checkActionStatus();
     });
+
+    function generateLocalBatch() {
+      const mode = document.getElementById('genLen').value;
+      const useSep = document.getElementById('genSep').checked;
+      const grid = document.getElementById('genGrid');
+      const alphaNum = 'abcdefghijklmnopqrstuvwxyz0123456789';
+      const digits = '0123456789';
+      const seps = ['-', '_', ' '];
+      const pick = (s) => s[Math.floor(Math.random() * s.length)];
+
+      grid.innerHTML = '';
+      const created = new Set();
+      while (created.size < 24) {
+        const len = mode === 'mix' ? (Math.random() < 0.3 ? 2 : 3) : Number(mode);
+        let name = '';
+        if (len === 2) {
+          name = Math.random() < 0.65 ? pick(alphaNum) + pick(digits) : pick(alphaNum) + pick(alphaNum);
+        } else if (useSep && Math.random() < 0.4) {
+          name = pick(alphaNum) + seps[Math.floor(Math.random() * seps.length)] + pick(alphaNum);
+        } else {
+          name = pick(alphaNum) + (Math.random() < 0.5 ? pick(digits) : pick(alphaNum)) + pick(alphaNum);
+        }
+        created.add(name);
+      }
+
+      for (const name of created) {
+        const chip = document.createElement('button');
+        chip.className = 'btn';
+        chip.style.color = 'var(--neon)';
+        chip.textContent = name;
+        chip.title = 'Click para copiar';
+        chip.addEventListener('click', async () => {
+          try {
+            await navigator.clipboard.writeText(name);
+            chip.textContent = `${name} ✓`;
+            setTimeout(() => (chip.textContent = name), 1100);
+          } catch {}
+        });
+        grid.appendChild(chip);
+      }
+    }
+
+    document.getElementById('genBtn').addEventListener('click', generateLocalBatch);
+    generateLocalBatch();
 
     setInterval(updateCountdown, 1000);
     setInterval(checkActionStatus, 15000);
