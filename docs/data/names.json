@@ -1,14 +1,88 @@
 {
-  "updatedAt": "2026-12-26T20:35:03.185Z",
+  "updatedAt": "2026-12-26T21:04:40.794Z",
   "stats": {
-    "totalScanned": 84,
+    "totalScanned": 110,
     "scannedThisRun": 25,
-    "totalCandidatesFound": 10,
+    "totalCandidatesFound": 18,
     "twoLetterCount": 2,
-    "threeLetterCount": 8,
-    "lastRunNewCount": 2
+    "threeLetterCount": 16,
+    "lastRunNewCount": 8
   },
   "candidates": [
+    {
+      "name": "JC9",
+      "length": 3,
+      "source": "wom-feed",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "oldNameFrom": "JC9",
+      "newNameTo": "BIG DOG JC",
+      "foundAt": "2026-12-26T21:04:40.794Z"
+    },
+    {
+      "name": "54p",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2026-12-26T21:04:40.794Z"
+    },
+    {
+      "name": "8ab",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2026-12-26T21:04:40.794Z"
+    },
+    {
+      "name": "75r",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2026-12-26T21:04:40.794Z"
+    },
+    {
+      "name": "30p",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2026-12-26T21:04:40.794Z"
+    },
+    {
+      "name": "ttq",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2026-12-26T21:04:40.794Z"
+    },
+    {
+      "name": "p74",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2026-12-26T21:04:40.794Z"
+    },
+    {
+      "name": "7lx",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2026-12-26T21:04:40.794Z"
+    },
     {
       "name": "5h",
       "length": 2,
@@ -93,6 +167,15 @@
     }
   ],
   "recentFeedReleases": [
+    {
+      "oldName": "JC9",
+      "newName": "BIG DOG JC",
+      "length": 3,
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "resolvedAt": "2026-12-26T20:59:43.594Z"
+    },
     {
       "oldName": "20",
       "newName": "chef",
