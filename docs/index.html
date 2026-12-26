@@ -457,9 +457,9 @@
       </div>
     </details>
 
-    <details class="feed-accordion">
+    <details class="feed-accordion" open>
       <summary>
-        <span>🎲 Generador local de combinaciones (para probar en OSRS — no interfiere con el escáner)</span>
+        <span>🎲 Generador local de combinaciones (para probar en OSRS — click en cualquiera para copiar)</span>
         <span style="color: var(--muted); font-size: 0.72rem;">[click para expandir/contraer]</span>
       </summary>
       <div style="padding: 0.65rem 0.8rem; border-top: 1px solid var(--border); display: flex; flex-direction: column; gap: 0.55rem;">
@@ -475,7 +475,8 @@
           <label style="color: var(--muted); font-size: 0.75rem; display: flex; align-items: center; gap: 0.3rem; cursor: pointer;">
             <input type="checkbox" id="genSep" checked /> incluir guion/espacio (-, _, espacio)
           </label>
-          <button class="btn btn-accent" id="genBtn">gen(24)</button>
+          <button class="btn btn-accent" id="genBtn">🎲 generar nuevos</button>
+          <button class="btn" id="copyAllGenBtn">📋 copiar todos</button>
         </div>
         <div id="genGrid" style="display: flex; flex-wrap: wrap; gap: 0.4rem;"></div>
       </div>
@@ -717,6 +718,8 @@
       checkActionStatus();
     });
 
+    let lastGeneratedList = [];
+
     function generateLocalBatch() {
       const mode = document.getElementById('genLen').value;
       const useSep = document.getElementById('genSep').checked;
@@ -741,7 +744,8 @@
         created.add(name);
       }
 
-      for (const name of created) {
+      lastGeneratedList = Array.from(created);
+      for (const name of lastGeneratedList) {
         const chip = document.createElement('button');
         chip.className = 'btn';
         chip.style.color = 'var(--neon)';
@@ -759,6 +763,14 @@
     }
 
     document.getElementById('genBtn').addEventListener('click', generateLocalBatch);
+    document.getElementById('copyAllGenBtn').addEventListener('click', async () => {
+      const btn = document.getElementById('copyAllGenBtn');
+      try {
+        await navigator.clipboard.writeText(lastGeneratedList.join(', '));
+        btn.textContent = '✓ copiados!';
+        setTimeout(() => (btn.textContent = '📋 copiar todos'), 1300);
+      } catch {}
+    });
     generateLocalBatch();
 
     setInterval(updateCountdown, 1000);
