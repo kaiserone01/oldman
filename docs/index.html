@@ -417,7 +417,8 @@
 
     <section class="controls">
       <div class="tabs" id="filterTabs">
-        <button class="tab active" data-filter="all">[all]</button>
+        <button class="tab active" data-filter="latest">[último lote]</button>
+        <button class="tab" data-filter="all">[todos]</button>
         <button class="tab" data-filter="2">[len:2]</button>
         <button class="tab" data-filter="3">[len:3]</button>
         <button class="tab" data-filter="wom-feed">[src:wom-feed]</button>
@@ -459,7 +460,7 @@
 
   <script>
     let globalData = null;
-    let currentFilter = 'all';
+    let currentFilter = 'latest';
     let searchTerm = '';
     let nextSyncMs = null;
 
@@ -525,7 +526,13 @@
         return;
       }
 
-      const filtered = globalData.candidates.filter((item) => {
+      const latestTs = globalData.updatedAt;
+      const sorted = [...globalData.candidates].sort(
+        (a, b) => new Date(b.foundAt) - new Date(a.foundAt)
+      );
+
+      const filtered = sorted.filter((item) => {
+        if (currentFilter === 'latest' && item.foundAt !== latestTs) return false;
         if (currentFilter === '2' && item.length !== 2) return false;
         if (currentFilter === '3' && item.length !== 3) return false;
         if (currentFilter === 'wom-feed' && item.source !== 'wom-feed') return false;
@@ -536,7 +543,10 @@
       countEl.textContent = `${filtered.length} items`;
 
       if (filtered.length === 0) {
-        container.innerHTML = '<div class="empty-state">// 0 coincidencias para el filtro actual</div>';
+        const msg = currentFilter === 'latest'
+          ? '// sin nombres nuevos en el último lote (pulsa [todos] para ver el historial)'
+          : '// 0 coincidencias para el filtro actual';
+        container.innerHTML = `<div class="empty-state">${msg}</div>`;
         return;
       }
 
@@ -549,11 +559,12 @@
         card.title = 'Click para copiar';
         const lenTag = item.length === 2 ? 'tag-2l' : 'tag-3l';
         const feedTag = item.source === 'wom-feed' ? '<span class="tag tag-feed">WOM</span>' : '';
+        const newTag = item.foundAt === latestTs ? '<span class="tag tag-feed">NEW</span>' : '';
 
         card.innerHTML = `
           <div class="name-row">
             <span class="rsn">${escapeHtml(item.name)}</span>
-            <span>${feedTag} <span class="tag ${lenTag}">${item.length}L</span></span>
+            <span>${newTag} ${feedTag} <span class="tag ${lenTag}">${item.length}L</span></span>
           </div>
           <div class="card-meta">
             <span>${formatDate(item.foundAt)}</span>

@@ -171,28 +171,19 @@ async function sendTelegramNotification(newCandidates, allCandidates, feedReleas
   lines.push('');
 
   if (newCandidates.length > 0) {
-    lines.push(`✨ <b>Nuevos en este escaneo (${newCandidates.length}):</b>`);
-    const newChips = newCandidates
-      .slice(0, 20)
-      .map((item) => `<code>${escapeHtml(item.name)}</code>${item.source === 'wom-feed' ? '🔥' : ''}`);
-    lines.push(newChips.join('  '));
+    const new2L = newCandidates.filter((c) => c.length === 2);
+    const new3L = newCandidates.filter((c) => c.length === 3);
+    lines.push(`✨ <b>Nuevos nombres encontrados (${newCandidates.length} — toca para copiar):</b>`);
+    if (new2L.length > 0) {
+      lines.push(`<b>2 letras (${new2L.length}):</b> ${new2L.map((c) => `<code>${escapeHtml(c.name)}</code>${c.source === 'wom-feed' ? '🔥' : ''}`).join('  ')}`);
+    }
+    if (new3L.length > 0) {
+      lines.push(`<b>3 letras (${new3L.length}):</b> ${new3L.slice(0, 40).map((c) => `<code>${escapeHtml(c.name)}</code>${c.source === 'wom-feed' ? '🔥' : ''}`).join('  ')}`);
+    }
     lines.push('');
   } else {
     lines.push('ℹ️ Sin nuevos candidatos en este lote.');
     lines.push('');
-  }
-
-  const list2L = allCandidates.filter((c) => c.length === 2);
-  const list3L = allCandidates.filter((c) => c.length === 3);
-
-  lines.push(`📋 <b>Lista disponible (${allCandidates.length} total — toca para copiar):</b>`);
-  if (list2L.length > 0) {
-    lines.push(`<b>2 letras (${list2L.length}):</b> ${list2L.slice(0, 40).map((c) => `<code>${escapeHtml(c.name)}</code>`).join('  ')}`);
-  }
-  if (list3L.length > 0) {
-    const shown3L = list3L.slice(0, 60);
-    const extra3L = list3L.length > 60 ? ` (+${list3L.length - 60} más en la web)` : '';
-    lines.push(`<b>3 letras (${list3L.length}):</b> ${shown3L.map((c) => `<code>${escapeHtml(c.name)}</code>`).join('  ')}${extra3L}`);
   }
 
   if (feedReleases.length > 0) {
