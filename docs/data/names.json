@@ -1,14 +1,48 @@
 {
-  "updatedAt": "2026-12-26T17:33:47.228Z",
+  "updatedAt": "2026-12-26T20:23:17.243Z",
   "stats": {
-    "totalScanned": 8,
-    "scannedThisRun": 8,
-    "totalCandidatesFound": 2,
-    "twoLetterCount": 0,
-    "threeLetterCount": 2,
-    "lastRunNewCount": 2
+    "totalScanned": 34,
+    "scannedThisRun": 25,
+    "totalCandidatesFound": 6,
+    "twoLetterCount": 1,
+    "threeLetterCount": 5,
+    "lastRunNewCount": 4
   },
   "candidates": [
+    {
+      "name": "20",
+      "length": 2,
+      "source": "wom-feed",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "oldNameFrom": "20",
+      "newNameTo": "chef",
+      "foundAt": "2026-12-26T20:23:17.243Z"
+    },
+    {
+      "name": "vzh",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "foundAt": "2026-12-26T20:23:17.243Z"
+    },
+    {
+      "name": "d9a",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "foundAt": "2026-12-26T20:23:17.243Z"
+    },
+    {
+      "name": "43y",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "foundAt": "2026-12-26T20:23:17.243Z"
+    },
     {
       "name": "gyd",
       "length": 3,
@@ -26,5 +60,14 @@
       "foundAt": "2026-12-26T17:33:47.228Z"
     }
   ],
-  "recentFeedReleases": []
+  "recentFeedReleases": [
+    {
+      "oldName": "20",
+      "newName": "chef",
+      "length": 2,
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "resolvedAt": "2026-12-26T20:18:34.855Z"
+    }
+  ]
 }
