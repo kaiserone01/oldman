@@ -1,0 +1,13 @@
+{
+  "name": "oldman-name-checker",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Monitor de nombres de 2 y 3 letras en Wise Old Man y OSRS con notificaciones a Telegram y GitHub Pages.",
+  "scripts": {
+    "check": "node src/check-names.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

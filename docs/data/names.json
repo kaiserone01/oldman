@@ -1,0 +1,30 @@
+{
+  "updatedAt": "2026-12-26T17:33:47.228Z",
+  "stats": {
+    "totalScanned": 8,
+    "scannedThisRun": 8,
+    "totalCandidatesFound": 2,
+    "twoLetterCount": 0,
+    "threeLetterCount": 2,
+    "lastRunNewCount": 2
+  },
+  "candidates": [
+    {
+      "name": "gyd",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "foundAt": "2026-12-26T17:33:47.228Z"
+    },
+    {
+      "name": "c9i",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "foundAt": "2026-12-26T17:33:47.228Z"
+    }
+  ],
+  "recentFeedReleases": []
+}

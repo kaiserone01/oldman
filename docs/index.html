@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wise Old Man — Nombres de 2 y 3 Letras</title>
+  <style>
+    :root {
+      --bg: #0f1218;
+      --surface: #171c26;
+      --surface-2: #1e2533;
+      --border: #2a3345;
+      --text: #e6ebf5;
+      --muted: #93a0b8;
+      --gold: #f5b942;
+      --gold-dim: rgba(245, 185, 66, 0.14);
+      --green: #3ddc97;
+      --green-dim: rgba(61, 220, 151, 0.14);
+      --blue: #58a6ff;
+      --blue-dim: rgba(88, 166, 255, 0.14);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: radial-gradient(circle at top, #182030 0%, var(--bg) 55%);
+      color: var(--text);
+      min-height: 100vh;
+      line-height: 1.5;
+    }
+
+    .container {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 2rem 1.25rem 4rem;
+    }
+
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 1rem;
+      margin-bottom: 1.75rem;
+      padding-bottom: 1.25rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .title-group h1 {
+      font-size: 1.75rem;
+      font-weight: 700;
+      color: var(--gold);
+      letter-spacing: -0.02em;
+    }
+
+    .title-group p {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-top: 0.3rem;
+    }
+
+    .header-actions {
+      display: flex;
+      gap: 0.6rem;
+      align-items: center;
+    }
+
+    .btn {
+      background: var(--surface-2);
+      color: var(--text);
+      border: 1px solid var(--border);
+      padding: 0.5rem 0.9rem;
+      border-radius: 8px;
+      font-size: 0.875rem;
+      font-weight: 500;
+      cursor: pointer;
+      text-decoration: none;
+      transition: border-color 0.15s, background 0.15s;
+    }
+
+    .btn:hover {
+      border-color: var(--gold);
+      background: #252e40;
+    }
+
+    .btn-primary {
+      background: var(--gold-dim);
+      border-color: var(--gold);
+      color: var(--gold);
+    }
+
+    .notice {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--gold);
+      border-radius: 8px;
+      padding: 0.85rem 1rem;
+      font-size: 0.88rem;
+      color: var(--muted);
+      margin-bottom: 1.5rem;
+    }
+
+    .notice strong {
+      color: var(--text);
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 0.9rem;
+      margin-bottom: 1.75rem;
+    }
+
+    .stat-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1rem 1.1rem;
+    }
+
+    .stat-label {
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--muted);
+    }
+
+    .stat-value {
+      font-size: 1.5rem;
+      font-weight: 700;
+      margin-top: 0.25rem;
+      color: var(--text);
+    }
+
+    .stat-value.gold {
+      color: var(--gold);
+    }
+
+    .controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 1.25rem;
+    }
+
+    .filter-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+    }
+
+    .tab {
+      background: var(--surface);
+      color: var(--muted);
+      border: 1px solid var(--border);
+      padding: 0.45rem 0.85rem;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+
+    .tab.active,
+    .tab:hover {
+      color: var(--gold);
+      border-color: var(--gold);
+      background: var(--gold-dim);
+    }
+
+    .search-input {
+      background: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 0.5rem 0.85rem;
+      font-size: 0.9rem;
+      min-width: 220px;
+      outline: none;
+    }
+
+    .search-input:focus {
+      border-color: var(--gold);
+    }
+
+    .names-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(175px, 1fr));
+      gap: 0.8rem;
+      margin-bottom: 2.5rem;
+    }
+
+    .name-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 0.9rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.45rem;
+      transition: transform 0.12s, border-color 0.15s;
+    }
+
+    .name-card:hover {
+      transform: translateY(-2px);
+      border-color: var(--gold);
+    }
+
+    .name-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .rsn {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .badge {
+      font-size: 0.72rem;
+      font-weight: 600;
+      padding: 0.15rem 0.45rem;
+      border-radius: 6px;
+    }
+
+    .badge-2l {
+      background: var(--gold-dim);
+      color: var(--gold);
+    }
+
+    .badge-3l {
+      background: var(--blue-dim);
+      color: var(--blue);
+    }
+
+    .badge-feed {
+      background: var(--green-dim);
+      color: var(--green);
+    }
+
+    .meta {
+      font-size: 0.76rem;
+      color: var(--muted);
+    }
+
+    .copy-btn {
+      margin-top: 0.25rem;
+      background: var(--surface-2);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 0.35rem 0.6rem;
+      font-size: 0.78rem;
+      cursor: pointer;
+    }
+
+    .copy-btn:hover {
+      border-color: var(--gold);
+      color: var(--gold);
+    }
+
+    .section-title {
+      font-size: 1.15rem;
+      font-weight: 600;
+      margin-bottom: 0.9rem;
+      color: var(--text);
+    }
+
+    .feed-table-wrap {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      overflow-x: auto;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.88rem;
+    }
+
+    th, td {
+      text-align: left;
+      padding: 0.75rem 1rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    th {
+      color: var(--muted);
+      font-weight: 600;
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    .empty-state {
+      background: var(--surface);
+      border: 1px dashed var(--border);
+      border-radius: 10px;
+      padding: 2rem;
+      text-align: center;
+      color: var(--muted);
+      margin-bottom: 2rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="title-group">
+        <h1>🧙‍♂️ Monitor de Nombres 2 y 3 Letras</h1>
+        <p>Consulta automática en Wise Old Man (/names &amp; jugadores) y OSRS Hiscores</p>
+      </div>
+      <div class="header-actions">
+        <a class="btn" href="https://wiseoldman.net/names" target="_blank" rel="noopener">Abrir WOM /names</a>
+        <button class="btn btn-primary" id="refreshBtn">Actualizar vista</button>
+      </div>
+    </header>
+
+    <div class="notice">
+      <strong>Cómo leer esta lista:</strong> Cada 30 minutos GitHub Actions revisa los cambios recientes de
+      <code>wiseoldman.net/names</code> y escanea combinaciones de 2 y 3 letras que <strong>no aparecen</strong> ni en
+      Wise Old Man ni en OSRS Hiscores. Eso indica un <em>posible</em> nombre disponible (puede estar en uso por una cuenta
+      sin ranking o baneada; pruébalo dentro de OSRS para confirmar).
+    </div>
+
+    <div class="stats-grid">
+      <div class="stat-card">
+        <div class="stat-label">Posibles disponibles</div>
+        <div class="stat-value gold" id="statTotal">—</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">De 2 letras</div>
+        <div class="stat-value" id="stat2L">—</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">De 3 letras</div>
+        <div class="stat-value" id="stat3L">—</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Total escaneados</div>
+        <div class="stat-value" id="statScanned">—</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Última actualización</div>
+        <div class="stat-value" style="font-size: 1rem; padding-top: 0.35rem;" id="statUpdated">—</div>
+      </div>
+    </div>
+
+    <div class="controls">
+      <div class="filter-tabs" id="filterTabs">
+        <button class="tab active" data-filter="all">Todos</button>
+        <button class="tab" data-filter="2">2 letras</button>
+        <button class="tab" data-filter="3">3 letras</button>
+        <button class="tab" data-filter="wom-feed">Liberados en WOM</button>
+      </div>
+      <input type="search" class="search-input" id="searchInput" placeholder="Buscar nombre (ej. x9, k2a)..." />
+    </div>
+
+    <div id="namesContainer"></div>
+
+    <h2 class="section-title">📜 Cambios recientes de 2–3 letras vistos en WOM /names</h2>
+    <div class="feed-table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Nombre anterior</th>
+            <th>Nuevo nombre</th>
+            <th>Longitud</th>
+            <th>Estado en WOM</th>
+            <th>Fecha</th>
+          </tr>
+        </thead>
+        <tbody id="feedTableBody">
+          <tr><td colspan="5" style="color: var(--muted);">Cargando...</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <script>
+    let globalData = null;
+    let currentFilter = 'all';
+    let searchTerm = '';
+
+    function formatDate(iso) {
+      if (!iso) return 'Sin datos';
+      const d = new Date(iso);
+      return d.toLocaleString('es-ES', {
+        dateStyle: 'short',
+        timeStyle: 'short',
+      });
+    }
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;');
+    }
+
+    function renderCandidates() {
+      const container = document.getElementById('namesContainer');
+      if (!globalData || !Array.isArray(globalData.candidates)) {
+        container.innerHTML = '<div class="empty-state">No hay datos todavía.</div>';
+        return;
+      }
+
+      const filtered = globalData.candidates.filter((item) => {
+        if (currentFilter === '2' && item.length !== 2) return false;
+        if (currentFilter === '3' && item.length !== 3) return false;
+        if (currentFilter === 'wom-feed' && item.source !== 'wom-feed') return false;
+        if (searchTerm && !item.name.toLowerCase().includes(searchTerm)) return false;
+        return true;
+      });
+
+      if (filtered.length === 0) {
+        container.innerHTML = '<div class="empty-state">No hay nombres que coincidan con el filtro actual.</div>';
+        return;
+      }
+
+      const grid = document.createElement('div');
+      grid.className = 'names-grid';
+
+      for (const item of filtered) {
+        const card = document.createElement('div');
+        card.className = 'name-card';
+        const lenBadge = item.length === 2 ? 'badge-2l' : 'badge-3l';
+        const sourceBadge = item.source === 'wom-feed'
+          ? '<span class="badge badge-feed">WOM Feed</span>'
+          : '';
+
+        card.innerHTML = `
+          <div class="name-top">
+            <span class="rsn">${escapeHtml(item.name)}</span>
+            <span class="badge ${lenBadge}">${item.length}L</span>
+          </div>
+          <div>${sourceBadge}</div>
+          <div class="meta">Encontrado: ${formatDate(item.foundAt)}</div>
+          <button class="copy-btn" data-name="${escapeHtml(item.name)}">Copiar nombre</button>
+        `;
+        grid.appendChild(card);
+      }
+
+      container.innerHTML = '';
+      container.appendChild(grid);
+
+      container.querySelectorAll('.copy-btn').forEach((btn) => {
+        btn.addEventListener('click', async () => {
+          const name = btn.getAttribute('data-name');
+          try {
+            await navigator.clipboard.writeText(name);
+            btn.textContent = '¡Copiado!';
+            setTimeout(() => (btn.textContent = 'Copiar nombre'), 1400);
+          } catch {
+            btn.textContent = name;
+          }
+        });
+      });
+    }
+
+    function renderFeed() {
+      const tbody = document.getElementById('feedTableBody');
+      const releases = (globalData && globalData.recentFeedReleases) || [];
+      if (releases.length === 0) {
+        tbody.innerHTML = '<tr><td colspan="5" style="color: var(--muted);">Aún no se han detectado cambios de 2 o 3 letras en los últimos lotes del feed de WOM.</td></tr>';
+        return;
+      }
+
+      tbody.innerHTML = releases.map((r) => `
+        <tr>
+          <td><code>${escapeHtml(r.oldName)}</code></td>
+          <td>${escapeHtml(r.newName)}</td>
+          <td>${r.length} letras</td>
+          <td>${r.womStatus === 'available' ? 'Libre en WOM' : 'En uso'}</td>
+          <td>${formatDate(r.resolvedAt)}</td>
+        </tr>
+      `).join('');
+    }
+
+    async function loadData() {
+      try {
+        const res = await fetch('./data/names.json?t=' + Date.now());
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        globalData = await res.json();
+
+        const stats = globalData.stats || {};
+        document.getElementById('statTotal').textContent = stats.totalCandidatesFound ?? 0;
+        document.getElementById('stat2L').textContent = stats.twoLetterCount ?? 0;
+        document.getElementById('stat3L').textContent = stats.threeLetterCount ?? 0;
+        document.getElementById('statScanned').textContent = stats.totalScanned ?? 0;
+        document.getElementById('statUpdated').textContent = formatDate(globalData.updatedAt);
+
+        renderCandidates();
+        renderFeed();
+      } catch (err) {
+        document.getElementById('namesContainer').innerHTML =
+          `<div class="empty-state">Error cargando <code>data/names.json</code> (${escapeHtml(err.message)}).</div>`;
+      }
+    }
+
+    document.getElementById('filterTabs').addEventListener('click', (e) => {
+      if (!e.target.classList.contains('tab')) return;
+      document.querySelectorAll('.tab').forEach((t) => t.classList.remove('active'));
+      e.target.classList.add('active');
+      currentFilter = e.target.getAttribute('data-filter');
+      renderCandidates();
+    });
+
+    document.getElementById('searchInput').addEventListener('input', (e) => {
+      searchTerm = e.target.value.trim().toLowerCase();
+      renderCandidates();
+    });
+
+    document.getElementById('refreshBtn').addEventListener('click', loadData);
+
+    loadData();
+  </script>
+</body>
+</html>
