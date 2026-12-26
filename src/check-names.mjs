@@ -148,7 +148,7 @@ function escapeHtml(str) {
     .replace(/>/g, '&gt;');
 }
 
-async function sendTelegramNotification(newCandidates, feedReleases, pagesUrl) {
+async function sendTelegramNotification(newCandidates, allCandidates, feedReleases, pagesUrl) {
   const token = process.env.TELEGRAM_BOT_TOKEN;
   const chatId = process.env.TELEGRAM_CHAT_ID;
 
@@ -167,21 +167,33 @@ async function sendTelegramNotification(newCandidates, feedReleases, pagesUrl) {
   lines.push('');
 
   if (newCandidates.length > 0) {
-    lines.push(`✨ <b>${newCandidates.length} posible(s) nombre(s) disponible(s):</b>`);
-    for (const item of newCandidates.slice(0, 20)) {
-      const tag = item.source === 'wom-feed' ? '🔥 Liberado en WOM' : '🎲 Escáner';
-      lines.push(`• <code>${escapeHtml(item.name)}</code> (${item.length}L) — ${tag}`);
-    }
-    if (newCandidates.length > 20) {
-      lines.push(`...y ${newCandidates.length - 20} más en la página.`);
-    }
+    lines.push(`✨ <b>Nuevos en este escaneo (${newCandidates.length}):</b>`);
+    const newChips = newCandidates
+      .slice(0, 20)
+      .map((item) => `<code>${escapeHtml(item.name)}</code>${item.source === 'wom-feed' ? '🔥' : ''}`);
+    lines.push(newChips.join('  '));
+    lines.push('');
   } else {
-    lines.push('ℹ️ Ejecución completada sin nuevos nombres candidatos en este lote.');
+    lines.push('ℹ️ Sin nuevos candidatos en este lote.');
+    lines.push('');
+  }
+
+  const list2L = allCandidates.filter((c) => c.length === 2);
+  const list3L = allCandidates.filter((c) => c.length === 3);
+
+  lines.push(`📋 <b>Lista disponible (${allCandidates.length} total — toca para copiar):</b>`);
+  if (list2L.length > 0) {
+    lines.push(`<b>2 letras (${list2L.length}):</b> ${list2L.slice(0, 40).map((c) => `<code>${escapeHtml(c.name)}</code>`).join('  ')}`);
+  }
+  if (list3L.length > 0) {
+    const shown3L = list3L.slice(0, 60);
+    const extra3L = list3L.length > 60 ? ` (+${list3L.length - 60} más en la web)` : '';
+    lines.push(`<b>3 letras (${list3L.length}):</b> ${shown3L.map((c) => `<code>${escapeHtml(c.name)}</code>`).join('  ')}${extra3L}`);
   }
 
   if (feedReleases.length > 0) {
     lines.push('');
-    lines.push('📜 <b>Últimos cambios 2–3L vistos en WOM /names:</b>');
+    lines.push('📜 <b>Cambios 2–3L vistos en WOM /names:</b>');
     for (const rel of feedReleases.slice(0, 5)) {
       lines.push(`• <code>${escapeHtml(rel.oldName)}</code> → ${escapeHtml(rel.newName)} (${rel.womStatus === 'available' ? 'libre en WOM' : 'en uso'})`);
     }
@@ -189,7 +201,7 @@ async function sendTelegramNotification(newCandidates, feedReleases, pagesUrl) {
 
   if (pagesUrl) {
     lines.push('');
-    lines.push(`🌐 <a href="${escapeHtml(pagesUrl)}">Ver lista completa en GitHub Pages</a>`);
+    lines.push(`🌐 <a href="${escapeHtml(pagesUrl)}">Abrir panel web</a>`);
   }
 
   lines.push('');
@@ -359,7 +371,7 @@ async function main() {
 
   const pagesUrl =
     process.env.PAGES_URL || 'https://kaiserone01.github.io/oldman/';
-  await sendTelegramNotification(newCandidates, newFeedReleases, pagesUrl);
+  await sendTelegramNotification(newCandidates, allCandidates, newFeedReleases, pagesUrl);
 }
 
 main().catch((err) => {
