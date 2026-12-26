@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-26T20:29:29.312Z",
+  "updatedAt": "2026-12-26T20:43:31.403Z",
   "stats": {
-    "totalScanned": 59,
-    "scannedThisRun": 25,
+    "totalScanned": 64,
+    "scannedThisRun": 5,
     "totalCandidatesFound": 8,
     "twoLetterCount": 1,
     "threeLetterCount": 7,
-    "lastRunNewCount": 2
+    "lastRunNewCount": 0
   },
   "candidates": [
     {
@@ -83,6 +83,7 @@
       "length": 2,
       "womStatus": "available",
       "hiscoresStatus": "available",
+      "rs3Status": "available",
       "resolvedAt": "2026-12-26T20:18:34.855Z"
     }
   ]

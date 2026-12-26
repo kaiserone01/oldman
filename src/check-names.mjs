@@ -11,6 +11,7 @@ const CHECKED_FILE = join(DATA_DIR, 'checked.json');
 
 const WOM_API = 'https://api.wiseoldman.net/v2';
 const OSRS_HISCORES = 'https://secure.runescape.com/m=hiscore_oldschool/index_lite.ws';
+const RS3_HISCORES = 'https://secure.runescape.com/m=hiscore/index_lite.ws';
 const USER_AGENT = 'oldman-name-checker/1.0 (https://github.com/kaiserone01/oldman)';
 
 const SCAN_BATCH_SIZE = Number(process.env.SCAN_BATCH_SIZE || 20);
@@ -81,13 +82,13 @@ async function checkWomPlayer(username) {
 }
 
 /**
- * Checks if a username exists on OSRS Hiscores.
+ * Checks if a username exists on OSRS or RS3 Hiscores.
  * Returns 'available' (404), 'taken' (200), or 'unknown' (error/5xx).
  */
-async function checkOsrsHiscores(username) {
+async function checkHiscores(baseUrl, username) {
   try {
     const res = await fetchWithTimeout(
-      `${OSRS_HISCORES}?player=${encodeURIComponent(username)}`
+      `${baseUrl}?player=${encodeURIComponent(username)}`
     );
     if (res.status === 404) return 'available';
     if (res.status === 200) return 'taken';
@@ -96,6 +97,9 @@ async function checkOsrsHiscores(username) {
     return 'unknown';
   }
 }
+
+const checkOsrsHiscores = (username) => checkHiscores(OSRS_HISCORES, username);
+const checkRs3Hiscores = (username) => checkHiscores(RS3_HISCORES, username);
 
 /**
  * Fetches recent name changes from Wise Old Man (/v2/names).
@@ -268,6 +272,7 @@ async function main() {
     await sleep(REQUEST_DELAY_MS);
     const womStatus = await checkWomPlayer(oldName);
     const hiscoresStatus = await checkOsrsHiscores(oldName);
+    const rs3Status = hiscoresStatus === 'available' ? await checkRs3Hiscores(oldName) : 'skipped';
 
     const releaseInfo = {
       oldName,
@@ -275,11 +280,12 @@ async function main() {
       length: oldName.length,
       womStatus,
       hiscoresStatus,
+      rs3Status,
       resolvedAt: entry.resolvedAt || entry.createdAt || now,
     };
     newFeedReleases.push(releaseInfo);
 
-    if (womStatus === 'available' && hiscoresStatus === 'available') {
+    if (womStatus === 'available' && hiscoresStatus === 'available' && rs3Status === 'available') {
       const key = oldName.toLowerCase();
       if (!existingMap.has(key)) {
         const candidate = {
@@ -288,6 +294,7 @@ async function main() {
           source: 'wom-feed',
           womStatus,
           hiscoresStatus,
+          rs3Status,
           oldNameFrom: oldName,
           newNameTo: newName,
           foundAt: now,
@@ -308,10 +315,13 @@ async function main() {
     await sleep(REQUEST_DELAY_MS);
     const womStatus = await checkWomPlayer(name);
     const hiscoresStatus = womStatus === 'available' ? await checkOsrsHiscores(name) : 'skipped';
+    const rs3Status = (womStatus === 'available' && hiscoresStatus === 'available')
+      ? await checkRs3Hiscores(name)
+      : 'skipped';
     scannedThisRun++;
     checkedSet.add(name.toLowerCase());
 
-    if (womStatus === 'available' && hiscoresStatus === 'available') {
+    if (womStatus === 'available' && hiscoresStatus === 'available' && rs3Status === 'available') {
       const key = name.toLowerCase();
       if (!existingMap.has(key)) {
         const candidate = {
@@ -320,6 +330,7 @@ async function main() {
           source: 'scanner',
           womStatus,
           hiscoresStatus,
+          rs3Status,
           foundAt: now,
         };
         existingMap.set(key, candidate);
