@@ -1,14 +1,86 @@
 {
-  "updatedAt": "2026-12-26T21:18:35.437Z",
+  "updatedAt": "2026-12-27T00:17:27.171Z",
   "stats": {
-    "totalScanned": 116,
-    "scannedThisRun": 6,
-    "totalCandidatesFound": 18,
+    "totalScanned": 156,
+    "scannedThisRun": 40,
+    "totalCandidatesFound": 26,
     "twoLetterCount": 2,
-    "threeLetterCount": 16,
-    "lastRunNewCount": 0
+    "threeLetterCount": 24,
+    "lastRunNewCount": 8
   },
   "candidates": [
+    {
+      "name": "1qr",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2026-12-27T00:17:27.171Z"
+    },
+    {
+      "name": "o17",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2026-12-27T00:17:27.171Z"
+    },
+    {
+      "name": "0o6",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2026-12-27T00:17:27.171Z"
+    },
+    {
+      "name": "y_v",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2026-12-27T00:17:27.171Z"
+    },
+    {
+      "name": "27r",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2026-12-27T00:17:27.171Z"
+    },
+    {
+      "name": "c4z",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2026-12-27T00:17:27.171Z"
+    },
+    {
+      "name": "z-g",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2026-12-27T00:17:27.171Z"
+    },
+    {
+      "name": "f_2",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2026-12-27T00:17:27.171Z"
+    },
     {
       "name": "JC9",
       "length": 3,
