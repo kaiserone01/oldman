@@ -1,14 +1,79 @@
 {
-  "updatedAt": "2026-12-27T18:38:33.681Z",
+  "updatedAt": "2026-12-27T22:42:59.516Z",
   "stats": {
-    "totalScanned": 357,
+    "totalScanned": 398,
     "scannedThisRun": 40,
-    "totalCandidatesFound": 56,
+    "totalCandidatesFound": 63,
     "twoLetterCount": 2,
-    "threeLetterCount": 54,
-    "lastRunNewCount": 8
+    "threeLetterCount": 61,
+    "lastRunNewCount": 7
   },
   "candidates": [
+    {
+      "name": "JM1",
+      "length": 3,
+      "source": "wom-feed",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "oldNameFrom": "JM1",
+      "newNameTo": "JQ5H",
+      "foundAt": "2026-12-27T22:42:59.516Z"
+    },
+    {
+      "name": "q g",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2026-12-27T22:42:59.516Z"
+    },
+    {
+      "name": "q-x",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2026-12-27T22:42:59.516Z"
+    },
+    {
+      "name": "7 q",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2026-12-27T22:42:59.516Z"
+    },
+    {
+      "name": "hto",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2026-12-27T22:42:59.516Z"
+    },
+    {
+      "name": "i-l",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2026-12-27T22:42:59.516Z"
+    },
+    {
+      "name": "9-y",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2026-12-27T22:42:59.516Z"
+    },
     {
       "name": "v4m",
       "length": 3,
@@ -511,6 +576,15 @@
     }
   ],
   "recentFeedReleases": [
+    {
+      "oldName": "JM1",
+      "newName": "JQ5H",
+      "length": 3,
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "resolvedAt": "2026-12-27T22:04:52.140Z"
+    },
     {
       "oldName": "0k1",
       "newName": "jeuu",
