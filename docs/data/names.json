@@ -1,14 +1,70 @@
 {
-  "updatedAt": "2026-12-27T05:17:35.778Z",
+  "updatedAt": "2026-12-27T06:11:01.280Z",
   "stats": {
-    "totalScanned": 236,
+    "totalScanned": 277,
     "scannedThisRun": 40,
-    "totalCandidatesFound": 32,
+    "totalCandidatesFound": 38,
     "twoLetterCount": 2,
-    "threeLetterCount": 30,
-    "lastRunNewCount": 4
+    "threeLetterCount": 36,
+    "lastRunNewCount": 6
   },
   "candidates": [
+    {
+      "name": "0k1",
+      "length": 3,
+      "source": "wom-feed",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "oldNameFrom": "0k1",
+      "newNameTo": "jeuu",
+      "foundAt": "2026-12-27T06:11:01.280Z"
+    },
+    {
+      "name": "98f",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2026-12-27T06:11:01.280Z"
+    },
+    {
+      "name": "w2x",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2026-12-27T06:11:01.280Z"
+    },
+    {
+      "name": "660",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2026-12-27T06:11:01.280Z"
+    },
+    {
+      "name": "l_8",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2026-12-27T06:11:01.280Z"
+    },
+    {
+      "name": "417",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2026-12-27T06:11:01.280Z"
+    },
     {
       "name": "xz0",
       "length": 3,
@@ -293,6 +349,15 @@
     }
   ],
   "recentFeedReleases": [
+    {
+      "oldName": "0k1",
+      "newName": "jeuu",
+      "length": 3,
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "resolvedAt": "2026-12-27T05:33:03.715Z"
+    },
     {
       "oldName": "JC9",
       "newName": "BIG DOG JC",
