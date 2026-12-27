@@ -509,26 +509,25 @@
     function computeNextCronTick(updatedAtIso) {
       const now = Date.now();
       const base = updatedAtIso ? new Date(updatedAtIso).getTime() : now;
-      // Cron runs every 10 min (:00, :10, :20, :30, :40, :50 UTC)
+      // Cron runs every 30 min (:00 and :30 UTC); fallback to updatedAt + 30m
       const d = new Date(now);
       const mins = d.getUTCMinutes();
       const next = new Date(now);
       next.setUTCSeconds(0, 0);
-      const nextTen = Math.floor(mins / 10) * 10 + 10;
-      if (nextTen < 60) {
-        next.setUTCMinutes(nextTen);
+      if (mins < 30) {
+        next.setUTCMinutes(30);
       } else {
         next.setUTCHours(d.getUTCHours() + 1, 0);
       }
       const cronMs = next.getTime();
-      const plus10 = base + 10 * 60 * 1000;
-      return plus10 > now ? Math.min(plus10, cronMs + 60000) : cronMs;
+      const plus30 = base + 30 * 60 * 1000;
+      return plus30 > now ? Math.min(plus30, cronMs + 60000) : cronMs;
     }
 
     function updateCountdown() {
       const pill = document.getElementById('countdownPill');
       if (!nextSyncMs) {
-        pill.textContent = 'NEXT_SYNC: 10:00';
+        pill.textContent = 'NEXT_SYNC: 30:00';
         return;
       }
       const diff = Math.max(0, Math.floor((nextSyncMs - Date.now()) / 1000));
@@ -537,7 +536,7 @@
       pill.textContent = `NEXT_SYNC: ${mm}:${ss}`;
 
       if (diff === 0) {
-        nextSyncMs = Date.now() + 10 * 60 * 1000;
+        nextSyncMs = Date.now() + 30 * 60 * 1000;
         loadData();
       }
     }
