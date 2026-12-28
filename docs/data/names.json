@@ -1,14 +1,23 @@
 {
-  "updatedAt": "2026-12-28T02:31:10.640Z",
+  "updatedAt": "2026-12-28T10:35:54.771Z",
   "stats": {
-    "totalScanned": 439,
+    "totalScanned": 479,
     "scannedThisRun": 40,
-    "totalCandidatesFound": 69,
+    "totalCandidatesFound": 70,
     "twoLetterCount": 2,
-    "threeLetterCount": 67,
-    "lastRunNewCount": 6
+    "threeLetterCount": 68,
+    "lastRunNewCount": 1
   },
   "candidates": [
+    {
+      "name": "m54",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2026-12-28T10:35:54.771Z"
+    },
     {
       "name": "aoh",
       "length": 3,
