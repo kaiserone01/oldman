@@ -1,14 +1,86 @@
 {
-  "updatedAt": "2026-12-28T10:35:54.771Z",
+  "updatedAt": "2026-12-28T21:15:32.732Z",
   "stats": {
-    "totalScanned": 479,
+    "totalScanned": 519,
     "scannedThisRun": 40,
-    "totalCandidatesFound": 70,
+    "totalCandidatesFound": 78,
     "twoLetterCount": 2,
-    "threeLetterCount": 68,
-    "lastRunNewCount": 1
+    "threeLetterCount": 76,
+    "lastRunNewCount": 8
   },
   "candidates": [
+    {
+      "name": "i_f",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2026-12-28T21:15:32.732Z"
+    },
+    {
+      "name": "4d4",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2026-12-28T21:15:32.732Z"
+    },
+    {
+      "name": "6s8",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2026-12-28T21:15:32.732Z"
+    },
+    {
+      "name": "3z3",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2026-12-28T21:15:32.732Z"
+    },
+    {
+      "name": "e v",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2026-12-28T21:15:32.732Z"
+    },
+    {
+      "name": "8_6",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2026-12-28T21:15:32.732Z"
+    },
+    {
+      "name": "l65",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2026-12-28T21:15:32.732Z"
+    },
+    {
+      "name": "71d",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2026-12-28T21:15:32.732Z"
+    },
     {
       "name": "m54",
       "length": 3,
