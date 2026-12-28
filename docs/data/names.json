@@ -1,14 +1,70 @@
 {
-  "updatedAt": "2026-12-27T22:42:59.516Z",
+  "updatedAt": "2026-12-28T02:31:10.640Z",
   "stats": {
-    "totalScanned": 398,
+    "totalScanned": 439,
     "scannedThisRun": 40,
-    "totalCandidatesFound": 63,
+    "totalCandidatesFound": 69,
     "twoLetterCount": 2,
-    "threeLetterCount": 61,
-    "lastRunNewCount": 7
+    "threeLetterCount": 67,
+    "lastRunNewCount": 6
   },
   "candidates": [
+    {
+      "name": "aoh",
+      "length": 3,
+      "source": "wom-feed",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "oldNameFrom": "aoh",
+      "newNameTo": "greendot73",
+      "foundAt": "2026-12-28T02:31:10.640Z"
+    },
+    {
+      "name": "3-0",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2026-12-28T02:31:10.640Z"
+    },
+    {
+      "name": "qgd",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2026-12-28T02:31:10.640Z"
+    },
+    {
+      "name": "gc9",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2026-12-28T02:31:10.640Z"
+    },
+    {
+      "name": "wfd",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2026-12-28T02:31:10.640Z"
+    },
+    {
+      "name": "b-y",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2026-12-28T02:31:10.640Z"
+    },
     {
       "name": "JM1",
       "length": 3,
@@ -576,6 +632,15 @@
     }
   ],
   "recentFeedReleases": [
+    {
+      "oldName": "aoh",
+      "newName": "greendot73",
+      "length": 3,
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "resolvedAt": "2026-12-28T02:13:08.378Z"
+    },
     {
       "oldName": "JM1",
       "newName": "JQ5H",
