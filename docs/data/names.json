@@ -1,14 +1,117 @@
 {
-  "updatedAt": "2026-12-29T03:49:19.599Z",
+  "updatedAt": "2026-12-29T11:50:11.893Z",
   "stats": {
-    "totalScanned": 559,
+    "totalScanned": 602,
     "scannedThisRun": 40,
-    "totalCandidatesFound": 81,
+    "totalCandidatesFound": 92,
     "twoLetterCount": 2,
-    "threeLetterCount": 79,
-    "lastRunNewCount": 3
+    "threeLetterCount": 90,
+    "lastRunNewCount": 11
   },
   "candidates": [
+    {
+      "name": "J1u",
+      "length": 3,
+      "source": "wom-feed",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "oldNameFrom": "J1u",
+      "newNameTo": "Mikaelangelo",
+      "foundAt": "2026-12-29T11:50:11.893Z"
+    },
+    {
+      "name": "8QN",
+      "length": 3,
+      "source": "wom-feed",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "oldNameFrom": "8QN",
+      "newNameTo": "syududuy",
+      "foundAt": "2026-12-29T11:50:11.893Z"
+    },
+    {
+      "name": "43a",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2026-12-29T11:50:11.893Z"
+    },
+    {
+      "name": "4 s",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2026-12-29T11:50:11.893Z"
+    },
+    {
+      "name": "1b6",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2026-12-29T11:50:11.893Z"
+    },
+    {
+      "name": "r4w",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2026-12-29T11:50:11.893Z"
+    },
+    {
+      "name": "0 u",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2026-12-29T11:50:11.893Z"
+    },
+    {
+      "name": "k_u",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2026-12-29T11:50:11.893Z"
+    },
+    {
+      "name": "943",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2026-12-29T11:50:11.893Z"
+    },
+    {
+      "name": "278",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2026-12-29T11:50:11.893Z"
+    },
+    {
+      "name": "o36",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2026-12-29T11:50:11.893Z"
+    },
     {
       "name": "g_v",
       "length": 3,
@@ -740,6 +843,33 @@
     }
   ],
   "recentFeedReleases": [
+    {
+      "oldName": "iq4",
+      "newName": "Perps",
+      "length": 3,
+      "womStatus": "available",
+      "hiscoresStatus": "taken",
+      "rs3Status": "skipped",
+      "resolvedAt": "2026-12-29T11:13:28.584Z"
+    },
+    {
+      "oldName": "J1u",
+      "newName": "Mikaelangelo",
+      "length": 3,
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "resolvedAt": "2026-12-29T11:03:22.367Z"
+    },
+    {
+      "oldName": "8QN",
+      "newName": "syududuy",
+      "length": 3,
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "resolvedAt": "2026-12-29T10:39:42.414Z"
+    },
     {
       "oldName": "aoh",
       "newName": "greendot73",
