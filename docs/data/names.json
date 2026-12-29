@@ -1,14 +1,77 @@
 {
-  "updatedAt": "2026-12-29T11:50:11.893Z",
+  "updatedAt": "2026-12-29T19:21:58.114Z",
   "stats": {
-    "totalScanned": 602,
+    "totalScanned": 642,
     "scannedThisRun": 40,
-    "totalCandidatesFound": 92,
+    "totalCandidatesFound": 99,
     "twoLetterCount": 2,
-    "threeLetterCount": 90,
-    "lastRunNewCount": 11
+    "threeLetterCount": 97,
+    "lastRunNewCount": 7
   },
   "candidates": [
+    {
+      "name": "4g6",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2026-12-29T19:21:58.114Z"
+    },
+    {
+      "name": "s71",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2026-12-29T19:21:58.114Z"
+    },
+    {
+      "name": "6 f",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2026-12-29T19:21:58.114Z"
+    },
+    {
+      "name": "0-2",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2026-12-29T19:21:58.114Z"
+    },
+    {
+      "name": "521",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2026-12-29T19:21:58.114Z"
+    },
+    {
+      "name": "1t8",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2026-12-29T19:21:58.114Z"
+    },
+    {
+      "name": "6r4",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2026-12-29T19:21:58.114Z"
+    },
     {
       "name": "J1u",
       "length": 3,
