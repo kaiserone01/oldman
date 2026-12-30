@@ -1,14 +1,77 @@
 {
-  "updatedAt": "2026-12-29T19:21:58.114Z",
+  "updatedAt": "2026-12-30T00:53:05.557Z",
   "stats": {
-    "totalScanned": 642,
+    "totalScanned": 682,
     "scannedThisRun": 40,
-    "totalCandidatesFound": 99,
+    "totalCandidatesFound": 106,
     "twoLetterCount": 2,
-    "threeLetterCount": 97,
+    "threeLetterCount": 104,
     "lastRunNewCount": 7
   },
   "candidates": [
+    {
+      "name": "0-k",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2026-12-30T00:53:05.557Z"
+    },
+    {
+      "name": "976",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2026-12-30T00:53:05.557Z"
+    },
+    {
+      "name": "e7d",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2026-12-30T00:53:05.557Z"
+    },
+    {
+      "name": "8p9",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2026-12-30T00:53:05.557Z"
+    },
+    {
+      "name": "1yu",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2026-12-30T00:53:05.557Z"
+    },
+    {
+      "name": "66i",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2026-12-30T00:53:05.557Z"
+    },
+    {
+      "name": "4b5",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2026-12-30T00:53:05.557Z"
+    },
     {
       "name": "4g6",
       "length": 3,
