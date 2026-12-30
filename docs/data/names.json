@@ -1,14 +1,86 @@
 {
-  "updatedAt": "2026-12-30T00:53:05.557Z",
+  "updatedAt": "2026-12-30T07:28:51.800Z",
   "stats": {
-    "totalScanned": 682,
+    "totalScanned": 722,
     "scannedThisRun": 40,
-    "totalCandidatesFound": 106,
+    "totalCandidatesFound": 114,
     "twoLetterCount": 2,
-    "threeLetterCount": 104,
-    "lastRunNewCount": 7
+    "threeLetterCount": 112,
+    "lastRunNewCount": 8
   },
   "candidates": [
+    {
+      "name": "ho2",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2026-12-30T07:28:51.800Z"
+    },
+    {
+      "name": "t-g",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2026-12-30T07:28:51.800Z"
+    },
+    {
+      "name": "2p1",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2026-12-30T07:28:51.800Z"
+    },
+    {
+      "name": "978",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2026-12-30T07:28:51.800Z"
+    },
+    {
+      "name": "yj3",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2026-12-30T07:28:51.800Z"
+    },
+    {
+      "name": "3f4",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2026-12-30T07:28:51.800Z"
+    },
+    {
+      "name": "1uv",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2026-12-30T07:28:51.800Z"
+    },
+    {
+      "name": "1or",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2026-12-30T07:28:51.800Z"
+    },
     {
       "name": "0-k",
       "length": 3,
