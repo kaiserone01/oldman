@@ -1,14 +1,68 @@
 {
-  "updatedAt": "2026-12-31T09:39:41.669Z",
+  "updatedAt": "2026-12-31T17:37:20.204Z",
   "stats": {
-    "totalScanned": 883,
+    "totalScanned": 923,
     "scannedThisRun": 40,
-    "totalCandidatesFound": 145,
+    "totalCandidatesFound": 151,
     "twoLetterCount": 3,
-    "threeLetterCount": 142,
-    "lastRunNewCount": 8
+    "threeLetterCount": 148,
+    "lastRunNewCount": 6
   },
   "candidates": [
+    {
+      "name": "y35",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2026-12-31T17:37:20.204Z"
+    },
+    {
+      "name": "2fd",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2026-12-31T17:37:20.204Z"
+    },
+    {
+      "name": "1r7",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2026-12-31T17:37:20.204Z"
+    },
+    {
+      "name": "q 9",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2026-12-31T17:37:20.204Z"
+    },
+    {
+      "name": "8yf",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2026-12-31T17:37:20.204Z"
+    },
+    {
+      "name": "7u9",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2026-12-31T17:37:20.204Z"
+    },
     {
       "name": "42y",
       "length": 3,
