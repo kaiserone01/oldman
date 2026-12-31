@@ -1,14 +1,86 @@
 {
-  "updatedAt": "2026-12-31T02:01:46.129Z",
+  "updatedAt": "2026-12-31T09:39:41.669Z",
   "stats": {
-    "totalScanned": 842,
+    "totalScanned": 883,
     "scannedThisRun": 40,
-    "totalCandidatesFound": 137,
+    "totalCandidatesFound": 145,
     "twoLetterCount": 3,
-    "threeLetterCount": 134,
-    "lastRunNewCount": 9
+    "threeLetterCount": 142,
+    "lastRunNewCount": 8
   },
   "candidates": [
+    {
+      "name": "42y",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2026-12-31T09:39:41.669Z"
+    },
+    {
+      "name": "z 7",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2026-12-31T09:39:41.669Z"
+    },
+    {
+      "name": "72u",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2026-12-31T09:39:41.669Z"
+    },
+    {
+      "name": "u q",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2026-12-31T09:39:41.669Z"
+    },
+    {
+      "name": "79e",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2026-12-31T09:39:41.669Z"
+    },
+    {
+      "name": "g14",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2026-12-31T09:39:41.669Z"
+    },
+    {
+      "name": "06m",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2026-12-31T09:39:41.669Z"
+    },
+    {
+      "name": "785",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2026-12-31T09:39:41.669Z"
+    },
     {
       "name": "7l1",
       "length": 3,
@@ -1248,6 +1320,15 @@
     }
   ],
   "recentFeedReleases": [
+    {
+      "oldName": "anp",
+      "newName": "Cluenie",
+      "length": 3,
+      "womStatus": "taken",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "resolvedAt": "2026-12-31T08:37:35.645Z"
+    },
     {
       "oldName": "iq4",
       "newName": "Perps",
