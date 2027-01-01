@@ -1,14 +1,95 @@
 {
-  "updatedAt": "2026-12-31T22:56:11.751Z",
+  "updatedAt": "2027-01-01T03:27:26.205Z",
   "stats": {
-    "totalScanned": 964,
+    "totalScanned": 1004,
     "scannedThisRun": 40,
-    "totalCandidatesFound": 153,
+    "totalCandidatesFound": 162,
     "twoLetterCount": 3,
-    "threeLetterCount": 150,
-    "lastRunNewCount": 2
+    "threeLetterCount": 159,
+    "lastRunNewCount": 9
   },
   "candidates": [
+    {
+      "name": "q h",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2027-01-01T03:27:26.205Z"
+    },
+    {
+      "name": "33c",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2027-01-01T03:27:26.205Z"
+    },
+    {
+      "name": "t7j",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2027-01-01T03:27:26.205Z"
+    },
+    {
+      "name": "t9t",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2027-01-01T03:27:26.205Z"
+    },
+    {
+      "name": "st2",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2027-01-01T03:27:26.205Z"
+    },
+    {
+      "name": "9t6",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2027-01-01T03:27:26.205Z"
+    },
+    {
+      "name": "6t5",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2027-01-01T03:27:26.205Z"
+    },
+    {
+      "name": "4_n",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2027-01-01T03:27:26.205Z"
+    },
+    {
+      "name": "e_7",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2027-01-01T03:27:26.205Z"
+    },
     {
       "name": "X2M",
       "length": 3,
