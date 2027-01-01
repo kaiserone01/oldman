@@ -1,14 +1,142 @@
 {
-  "updatedAt": "2027-01-01T11:37:02.416Z",
+  "updatedAt": "2027-01-01T19:13:30.114Z",
   "stats": {
-    "totalScanned": 1044,
+    "totalScanned": 1085,
     "scannedThisRun": 40,
-    "totalCandidatesFound": 176,
+    "totalCandidatesFound": 190,
     "twoLetterCount": 3,
-    "threeLetterCount": 173,
+    "threeLetterCount": 187,
     "lastRunNewCount": 14
   },
   "candidates": [
+    {
+      "name": "pd8",
+      "length": 3,
+      "source": "wom-feed",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "oldNameFrom": "pd8",
+      "newNameTo": "0lf",
+      "foundAt": "2027-01-01T19:13:30.114Z"
+    },
+    {
+      "name": "0-b",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2027-01-01T19:13:30.114Z"
+    },
+    {
+      "name": "063",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2027-01-01T19:13:30.114Z"
+    },
+    {
+      "name": "w-3",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2027-01-01T19:13:30.114Z"
+    },
+    {
+      "name": "3f6",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2027-01-01T19:13:30.114Z"
+    },
+    {
+      "name": "67x",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2027-01-01T19:13:30.114Z"
+    },
+    {
+      "name": "24x",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2027-01-01T19:13:30.114Z"
+    },
+    {
+      "name": "7_1",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2027-01-01T19:13:30.114Z"
+    },
+    {
+      "name": "o-a",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2027-01-01T19:13:30.114Z"
+    },
+    {
+      "name": "s m",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2027-01-01T19:13:30.114Z"
+    },
+    {
+      "name": "9-k",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2027-01-01T19:13:30.114Z"
+    },
+    {
+      "name": "1j7",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2027-01-01T19:13:30.114Z"
+    },
+    {
+      "name": "25h",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2027-01-01T19:13:30.114Z"
+    },
+    {
+      "name": "1w9",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2027-01-01T19:13:30.114Z"
+    },
     {
       "name": "j-x",
       "length": 3,
@@ -1601,6 +1729,15 @@
     }
   ],
   "recentFeedReleases": [
+    {
+      "oldName": "pd8",
+      "newName": "0lf",
+      "length": 3,
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "resolvedAt": "2027-01-01T19:01:44.046Z"
+    },
     {
       "oldName": "X2M",
       "newName": "Engz",
