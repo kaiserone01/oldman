@@ -1,14 +1,153 @@
 {
-  "updatedAt": "2027-01-02T07:22:03.663Z",
+  "updatedAt": "2027-01-02T14:42:57.505Z",
   "stats": {
-    "totalScanned": 1167,
+    "totalScanned": 1209,
     "scannedThisRun": 40,
-    "totalCandidatesFound": 207,
+    "totalCandidatesFound": 222,
     "twoLetterCount": 3,
-    "threeLetterCount": 204,
-    "lastRunNewCount": 8
+    "threeLetterCount": 219,
+    "lastRunNewCount": 15
   },
   "candidates": [
+    {
+      "name": "5lo",
+      "length": 3,
+      "source": "wom-feed",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "oldNameFrom": "5lo",
+      "newNameTo": "Give Fang",
+      "foundAt": "2027-01-02T14:42:57.505Z"
+    },
+    {
+      "name": "OJL",
+      "length": 3,
+      "source": "wom-feed",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "oldNameFrom": "OJL",
+      "newNameTo": "Hiplaaja",
+      "foundAt": "2027-01-02T14:42:57.505Z"
+    },
+    {
+      "name": "0y1",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2027-01-02T14:42:57.505Z"
+    },
+    {
+      "name": "vvj",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2027-01-02T14:42:57.505Z"
+    },
+    {
+      "name": "m91",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2027-01-02T14:42:57.505Z"
+    },
+    {
+      "name": "6j0",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2027-01-02T14:42:57.505Z"
+    },
+    {
+      "name": "09g",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2027-01-02T14:42:57.505Z"
+    },
+    {
+      "name": "93h",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2027-01-02T14:42:57.505Z"
+    },
+    {
+      "name": "1r2",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2027-01-02T14:42:57.505Z"
+    },
+    {
+      "name": "5q2",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2027-01-02T14:42:57.505Z"
+    },
+    {
+      "name": "u-y",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2027-01-02T14:42:57.505Z"
+    },
+    {
+      "name": "l_0",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2027-01-02T14:42:57.505Z"
+    },
+    {
+      "name": "k-b",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2027-01-02T14:42:57.505Z"
+    },
+    {
+      "name": "45v",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2027-01-02T14:42:57.505Z"
+    },
+    {
+      "name": "1rw",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2027-01-02T14:42:57.505Z"
+    },
     {
       "name": "v5i",
       "length": 3,
@@ -1884,6 +2023,24 @@
     }
   ],
   "recentFeedReleases": [
+    {
+      "oldName": "5lo",
+      "newName": "Give Fang",
+      "length": 3,
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "resolvedAt": "2027-01-02T14:23:25.462Z"
+    },
+    {
+      "oldName": "OJL",
+      "newName": "Hiplaaja",
+      "length": 3,
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "resolvedAt": "2027-01-02T14:23:18.940Z"
+    },
     {
       "oldName": "Zaw",
       "newName": "Stockholm",
