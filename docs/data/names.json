@@ -1,14 +1,97 @@
 {
-  "updatedAt": "2027-01-01T19:13:30.114Z",
+  "updatedAt": "2027-01-02T00:50:54.251Z",
   "stats": {
-    "totalScanned": 1085,
+    "totalScanned": 1126,
     "scannedThisRun": 40,
-    "totalCandidatesFound": 190,
+    "totalCandidatesFound": 199,
     "twoLetterCount": 3,
-    "threeLetterCount": 187,
-    "lastRunNewCount": 14
+    "threeLetterCount": 196,
+    "lastRunNewCount": 9
   },
   "candidates": [
+    {
+      "name": "Dii",
+      "length": 3,
+      "source": "wom-feed",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "oldNameFrom": "Dii",
+      "newNameTo": "Australia",
+      "foundAt": "2027-01-02T00:50:54.251Z"
+    },
+    {
+      "name": "5om",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2027-01-02T00:50:54.251Z"
+    },
+    {
+      "name": "27v",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2027-01-02T00:50:54.251Z"
+    },
+    {
+      "name": "20s",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2027-01-02T00:50:54.251Z"
+    },
+    {
+      "name": "6 3",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2027-01-02T00:50:54.251Z"
+    },
+    {
+      "name": "8_s",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2027-01-02T00:50:54.251Z"
+    },
+    {
+      "name": "9p1",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2027-01-02T00:50:54.251Z"
+    },
+    {
+      "name": "h78",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2027-01-02T00:50:54.251Z"
+    },
+    {
+      "name": "ui4",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2027-01-02T00:50:54.251Z"
+    },
     {
       "name": "pd8",
       "length": 3,
@@ -1729,6 +1812,15 @@
     }
   ],
   "recentFeedReleases": [
+    {
+      "oldName": "Dii",
+      "newName": "Australia",
+      "length": 3,
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "resolvedAt": "2027-01-02T00:47:12.101Z"
+    },
     {
       "oldName": "pd8",
       "newName": "0lf",
