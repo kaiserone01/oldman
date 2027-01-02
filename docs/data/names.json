@@ -1,14 +1,86 @@
 {
-  "updatedAt": "2027-01-02T00:50:54.251Z",
+  "updatedAt": "2027-01-02T07:22:03.663Z",
   "stats": {
-    "totalScanned": 1126,
+    "totalScanned": 1167,
     "scannedThisRun": 40,
-    "totalCandidatesFound": 199,
+    "totalCandidatesFound": 207,
     "twoLetterCount": 3,
-    "threeLetterCount": 196,
-    "lastRunNewCount": 9
+    "threeLetterCount": 204,
+    "lastRunNewCount": 8
   },
   "candidates": [
+    {
+      "name": "v5i",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2027-01-02T07:22:03.663Z"
+    },
+    {
+      "name": "mjv",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2027-01-02T07:22:03.663Z"
+    },
+    {
+      "name": "v3s",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2027-01-02T07:22:03.663Z"
+    },
+    {
+      "name": "87r",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2027-01-02T07:22:03.663Z"
+    },
+    {
+      "name": "2_a",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2027-01-02T07:22:03.663Z"
+    },
+    {
+      "name": "y4v",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2027-01-02T07:22:03.663Z"
+    },
+    {
+      "name": "227",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2027-01-02T07:22:03.663Z"
+    },
+    {
+      "name": "811",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2027-01-02T07:22:03.663Z"
+    },
     {
       "name": "Dii",
       "length": 3,
@@ -1812,6 +1884,15 @@
     }
   ],
   "recentFeedReleases": [
+    {
+      "oldName": "Zaw",
+      "newName": "Stockholm",
+      "length": 3,
+      "womStatus": "available",
+      "hiscoresStatus": "taken",
+      "rs3Status": "skipped",
+      "resolvedAt": "2027-01-02T06:17:15.806Z"
+    },
     {
       "oldName": "Dii",
       "newName": "Australia",
