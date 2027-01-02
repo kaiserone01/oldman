@@ -1,14 +1,113 @@
 {
-  "updatedAt": "2027-01-02T14:42:57.505Z",
+  "updatedAt": "2027-01-02T19:45:53.938Z",
   "stats": {
-    "totalScanned": 1209,
+    "totalScanned": 1250,
     "scannedThisRun": 40,
-    "totalCandidatesFound": 222,
+    "totalCandidatesFound": 233,
     "twoLetterCount": 3,
-    "threeLetterCount": 219,
-    "lastRunNewCount": 15
+    "threeLetterCount": 230,
+    "lastRunNewCount": 11
   },
   "candidates": [
+    {
+      "name": "ci7",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2027-01-02T19:45:53.938Z"
+    },
+    {
+      "name": "4tm",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2027-01-02T19:45:53.938Z"
+    },
+    {
+      "name": "jd3",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2027-01-02T19:45:53.938Z"
+    },
+    {
+      "name": "p20",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2027-01-02T19:45:53.938Z"
+    },
+    {
+      "name": "er3",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2027-01-02T19:45:53.938Z"
+    },
+    {
+      "name": "t_9",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2027-01-02T19:45:53.938Z"
+    },
+    {
+      "name": "1y7",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2027-01-02T19:45:53.938Z"
+    },
+    {
+      "name": "d1u",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2027-01-02T19:45:53.938Z"
+    },
+    {
+      "name": "769",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2027-01-02T19:45:53.938Z"
+    },
+    {
+      "name": "990",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2027-01-02T19:45:53.938Z"
+    },
+    {
+      "name": "324",
+      "length": 3,
+      "source": "scanner",
+      "womStatus": "available",
+      "hiscoresStatus": "available",
+      "rs3Status": "available",
+      "foundAt": "2027-01-02T19:45:53.938Z"
+    },
     {
       "name": "5lo",
       "length": 3,
@@ -2023,6 +2122,15 @@
     }
   ],
   "recentFeedReleases": [
+    {
+      "oldName": "bqi",
+      "newName": "Dlews 2",
+      "length": 3,
+      "womStatus": "available",
+      "hiscoresStatus": "unknown",
+      "rs3Status": "skipped",
+      "resolvedAt": "2027-01-02T19:44:10.961Z"
+    },
     {
       "oldName": "5lo",
       "newName": "Give Fang",
